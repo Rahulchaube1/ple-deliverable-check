@@ -1,0 +1,27 @@
+{
+  "task": "cooling-water-flush-plan",
+  "model": "openai/gpt-oss-120b",
+  "harness_commit": "42ac6a6ad624dd77205657fe696bba5fe8a772a0",
+  "workflow_run": 46275386333,
+  "workflow_conclusion": "failure",
+  "artifact_id": 15316422363,
+  "artifact_sha256": "666b4f15c4e51abc2e8292dc08b23f4dc37e4917e322065364b725b7bc15de37",
+  "artifact_expires_at": "2026-12-06T15:18:06Z",
+  "score": 0,
+  "reward": 0,
+  "measured": true,
+  "classification": "harness",
+  "judge": "Official automated checks",
+  "next_task": "wind-diaphragm-shear",
+  "quota": {
+    "type": "tokens_per_day",
+    "limit": 200000,
+    "used": 199147,
+    "requested": 9353,
+    "observed_utc": "2026-11-29T15:18:06.344424Z",
+    "retry_seconds": 3672,
+    "estimated_request_retry_utc": "2026-11-29T16:19:18.344Z",
+    "full_reset_at": null
+  },
+  "scheduling_note": "The interval applies to the rejected request. Check available quota before the next full trial. Without fresh evidence of sufficient replenishment, allow a daily window through 2026-11-30T15:18:07Z."
+}
