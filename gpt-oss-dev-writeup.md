@@ -1,6 +1,6 @@
 # Testing a deliverable-checking engineering agent on GPT-OSS 120B
 
-Development results as of November 27, 2026. Seven of the 29 PLE development tasks have a measured result for this harness.
+Development results as of November 29, 2026. Eight of the 29 PLE development tasks have a measured result for this harness.
 
 The harness asks the model to identify its deliverables, write them inside the task workspace, then reopen the files before declaring completion. We tested whether that process could finish with GPT-OSS 120B on Groq’s free service. The initial three trials exported a file and received zero reward. A daily token limit interrupted two trials, and a per-minute limit interrupted the third.
 
@@ -24,4 +24,6 @@ The [medium-voltage conveyance study](./evaluation-results/45848391548.json) rec
 
 On November 27, the [device-takeoff trial](./evaluation-results/46032541689.json) received 0.0 from the official automated checks. The evaluator marked it complete with classification `ok`. Across seven trials, six distinct tasks have measured scores, all zero. At that point, 23 tasks were unmeasured.
 
-The [Division 26 specifications trial](./evaluation-results/46043325885.json) received an official reward of 0.0 and a `harness` classification. Groq rejected a 6,120-token request with 4,428 tokens left in the daily allowance. The provider gave a retry interval for that request and did not report a full daily reset time. All seven measured tasks used official automated checks and scored zero. The remaining 22 tasks are unmeasured.
+The [Division 26 specifications trial](./evaluation-results/46043325885.json) received an official reward of 0.0 and a `harness` classification. Groq rejected a 6,120-token request with 4,428 tokens left in the daily allowance. The provider gave a retry interval for that request and did not report a full daily reset time. All seven measured tasks used official automated checks and scored zero. At that point, 22 tasks were unmeasured.
+
+On November 29, the [heat-rejection life-cycle cost trial](./evaluation-results/46268359942.json) completed with classification `ok` and received 0.0 from the official automated checks. All eight distinct tasks measured so far have scored zero. The other 21 tasks have no measured result.
