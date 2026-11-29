@@ -1,6 +1,6 @@
 # Testing a deliverable-checking engineering agent on GPT-OSS 120B
 
-Development results as of November 29, 2026. Eight of the 29 PLE development tasks have a measured result for this harness.
+Development results as of November 29, 2026. Nine of the 29 PLE development tasks have a measured result for this harness.
 
 The harness asks the model to identify its deliverables, write them inside the task workspace, then reopen the files before declaring completion. We tested whether that process could finish with GPT-OSS 120B on Groq’s free service. The initial three trials exported a file and received zero reward. A daily token limit interrupted two trials, and a per-minute limit interrupted the third.
 
@@ -26,4 +26,6 @@ On November 27, the [device-takeoff trial](./evaluation-results/46032541689.json
 
 The [Division 26 specifications trial](./evaluation-results/46043325885.json) received an official reward of 0.0 and a `harness` classification. Groq rejected a 6,120-token request with 4,428 tokens left in the daily allowance. The provider gave a retry interval for that request and did not report a full daily reset time. All seven measured tasks used official automated checks and scored zero. At that point, 22 tasks were unmeasured.
 
-On November 29, the [heat-rejection life-cycle cost trial](./evaluation-results/46268359942.json) completed with classification `ok` and received 0.0 from the official automated checks. All eight distinct tasks measured so far have scored zero. The other 21 tasks have no measured result.
+On November 29, the [heat-rejection life-cycle cost trial](./evaluation-results/46268359942.json) completed with classification `ok` and received 0.0 from the official automated checks. At that point, all eight measured tasks had scored zero.
+
+The [cooling-water flush plan trial](./evaluation-results/46275386333.json) received an official reward of 0.0 with classification `harness`. Groq rejected a 9,353-token request with 853 tokens left in the daily allowance. Its retry interval applied to that request. The evaluator recorded a measured score and GitHub retained the encrypted evidence. All nine measured tasks have scored zero using official automated checks. Twenty tasks remain unmeasured.
