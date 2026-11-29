@@ -1,0 +1,15 @@
+{
+  "task": "heat-rejection-life-cycle-cost",
+  "model": "openai/gpt-oss-120b",
+  "harness_commit": "42ac6a6ad624dd77205657fe696bba5fe8a772a0",
+  "workflow_run": 46268359942,
+  "artifact_id": 15315165057,
+  "artifact_sha256": "caea47adff7da50abf44a4c2399fa127b2618f12f640af944d6e2d44bf7cadbd",
+  "artifact_expires_at": "2026-12-06T14:23:05Z",
+  "score": 0,
+  "reward": 0,
+  "measured": true,
+  "classification": "ok",
+  "judge": "Official automated checks",
+  "next_task": "cooling-water-flush-plan"
+}
