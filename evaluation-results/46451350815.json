@@ -1,0 +1,16 @@
+{
+  "task": "wind-diaphragm-shear",
+  "model": "openai/gpt-oss-120b",
+  "harness_commit": "42ac6a6ad624dd77205657fe696bba5fe8a772a0",
+  "workflow_run": 46451350815,
+  "job_id": 141962432662,
+  "artifact_id": 15396873507,
+  "artifact_sha256": "b3b649207a01ef7a7da52d35f189fb24fd1ed8c048c1f04ee318bf01ce794bb1",
+  "artifact_expires_at": "2026-12-07T16:03:49Z",
+  "score": 0,
+  "reward": 0,
+  "measured": true,
+  "classification": "ok",
+  "judge": "Official automated checks",
+  "next_task": "seismic-diaphragm-shear"
+}
