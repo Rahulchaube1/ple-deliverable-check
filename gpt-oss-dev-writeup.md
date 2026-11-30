@@ -1,6 +1,6 @@
 # Testing a deliverable-checking engineering agent on GPT-OSS 120B
 
-As of November 30, 2026, the evaluator has recorded rewards for 10 of the 29 development tasks, including interrupted attempts.
+As of November 30, 2026, the evaluator has recorded rewards for 11 of the 29 development tasks, including interrupted attempts.
 
 The harness asks the model to identify its deliverables, write them inside the task workspace, then reopen the files before declaring completion. We tested whether that process could finish with GPT-OSS 120B on Groq’s free service. The initial three trials exported a file and received zero reward. A daily token limit interrupted two trials, and a per-minute limit interrupted the third.
 
@@ -31,3 +31,5 @@ On November 29, the [heat-rejection life-cycle cost trial](./evaluation-results/
 The [cooling-water flush plan trial](./evaluation-results/46275386333.json) returned 0.0 with classification `harness`. Groq reported 199,147 of 200,000 organization-wide daily tokens used and rejected a request for 9,353 tokens. A permission diagnostic also appeared during the run. Its contribution to the failure is unresolved. This attempt records a harness failure and leaves performance on the task undetermined. The separate heat-rejection trial completed its checks and scored 0.0. Across the 29 development tasks, nine have recorded rewards, including interrupted attempts, and twenty have no recorded reward.
 
 On November 30, the [wind-diaphragm shear trial](./evaluation-results/46451350815.json) completed the official automated checks and received 0.0 with classification `ok`. Nineteen tasks still have no recorded reward.
+
+The [seismic-diaphragm shear trial](./evaluation-results/46464108269.json) ended with a recorded reward of 0.0 and classification `harness`. Groq rejected a 6,388-token request with 6,336 tokens left in the daily allowance. A permission diagnostic also appeared. This interruption leaves task performance undetermined. The encrypted evidence upload succeeded. Across 12 trials on 11 distinct tasks, four tasks completed the automated checks and scored 0.0. Seven have only interrupted results, and 18 have no recorded reward. No model judge was used in these trials.
