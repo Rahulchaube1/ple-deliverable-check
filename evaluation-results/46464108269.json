@@ -1,0 +1,28 @@
+{
+  "task": "seismic-diaphragm-shear",
+  "model": "openai/gpt-oss-120b",
+  "harness_commit": "42ac6a6ad624dd77205657fe696bba5fe8a772a0",
+  "workflow_run": 46464108269,
+  "job_id": 142007955061,
+  "workflow_conclusion": "failure",
+  "artifact_id": 15403286577,
+  "artifact_sha256": "15df09e10d892e7c3ca39bac8e43cb5f8484daefd9b7159eb893cec2120a8ec9",
+  "artifact_expires_at": "2026-12-07T17:14:51Z",
+  "score": 0,
+  "reward": 0,
+  "measured": true,
+  "classification": "harness",
+  "judge": "Official automated checks",
+  "next_task": "roof-deck-design",
+  "quota": {
+    "type": "tokens_per_day",
+    "limit": 200000,
+    "used": 193664,
+    "requested": 6388,
+    "observed_utc": "2026-11-30T17:14:51.332294Z",
+    "retry_seconds": 22.464,
+    "full_reset_at": null
+  },
+  "diagnostics": "The evaluator recorded a zero reward for an interrupted trial. The log also contains a permission marker, whose cause and impact are unverified. The encrypted evidence upload succeeded.",
+  "scheduling_note": "The 22.464-second interval applies to one rejected request. Without evidence of sufficient daily quota earlier, recheck after the conservative 24-hour window on 2026-12-01 at 17:14:52 UTC. The notified key expiry is 18:29:59 UTC that day."
+}
