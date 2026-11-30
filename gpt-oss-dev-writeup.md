@@ -1,6 +1,6 @@
 # Testing a deliverable-checking engineering agent on GPT-OSS 120B
 
-Development results as of November 29, 2026. Nine of the 29 PLE development tasks have a measured result for this harness.
+As of November 30, 2026, the evaluator has recorded rewards for 10 of the 29 development tasks, including interrupted attempts.
 
 The harness asks the model to identify its deliverables, write them inside the task workspace, then reopen the files before declaring completion. We tested whether that process could finish with GPT-OSS 120B on Groq’s free service. The initial three trials exported a file and received zero reward. A daily token limit interrupted two trials, and a per-minute limit interrupted the third.
 
@@ -29,3 +29,5 @@ The [Division 26 specifications trial](./evaluation-results/46043325885.json) re
 On November 29, the [heat-rejection life-cycle cost trial](./evaluation-results/46268359942.json) completed with classification `ok` and received 0.0 from the official automated checks. At that point, all eight measured tasks had scored zero.
 
 The [cooling-water flush plan trial](./evaluation-results/46275386333.json) returned 0.0 with classification `harness`. Groq reported 199,147 of 200,000 organization-wide daily tokens used and rejected a request for 9,353 tokens. A permission diagnostic also appeared during the run. Its contribution to the failure is unresolved. This attempt records a harness failure and leaves performance on the task undetermined. The separate heat-rejection trial completed its checks and scored 0.0. Across the 29 development tasks, nine have recorded rewards, including interrupted attempts, and twenty have no recorded reward.
+
+On November 30, the [wind-diaphragm shear trial](./evaluation-results/46451350815.json) completed the official automated checks and received 0.0 with classification `ok`. Nineteen tasks still have no recorded reward.
